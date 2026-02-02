@@ -1,0 +1,40 @@
+{
+  "compilerOptions": {
+    "target":"ES2022",
+    "module":"NodeNext",
+    "moduleResolution":"NodeNext",
+    "outDir":"./dist",
+    "rootDir":"./src",
+    "strict":true,
+    "esModuleInterop":true,
+    "allowSyntheticDefaultImports": true,
+    "skipLibCheck":true,
+    "forceConsistentCasingInFileNames":true,
+    "baseUrl": "./src",
+    "declaration": false,
+    "paths": {
+      "@controllers/*": ["controllers/*"],
+      "@models/*": ["models/*"],
+      "@routes/*": ["routes/*"],
+      "@middlewares/*": ["middlewares/*"],
+      "@services/*": ["services/*"],
+      "@utils/*": ["utils/*"],
+      "@config/*": ["config/*"],
+      "@views/*": ["views/*"]
+    },
+    "types": ["node", "jest"],
+    "sourceMap": true,
+    "inlineSources": true,
+    "noImplicitAny": true,
+    "strictNullChecks": true,
+    "strictFunctionTypes": true,
+    "strictBindCallApply": true,
+    "noImplicitThis": true,
+    "alwaysStrict": true,
+    "experimentalDecorators": true,
+    "emitDecoratorMetadata": true,
+    "strictPropertyInitialization": false
+  },
+  "include": ["src/**/*"],
+  "exclude": ["node_modules", "dist", "tests", "**/*.spec.ts", "**/*.test.ts"]
+}
